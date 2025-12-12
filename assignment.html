@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Assignment</title>
+        
+
+        <!-- BOOTSTRAP -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+        <!-- Google font -->
+        <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap" rel="stylesheet">
+        <!-- Font awesome -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+        <style>
+            body{
+                font-family: Arial, Helvetica, sans-serif;
+                width: 100%;
+            }
+            h1,h2,h3,h4,h5.title-font{
+                font-family: 'Play',sans-serif;
+            }
+            .navbar-nav li a {
+            font-weight: 500;
+            padding: 12px 18px;
+            }
+            .icon-box i{
+                font-size: 40px;
+                color: #f39c12;
+            }
+            .company-logo img{
+                width: 100%;
+                max-width: 220px;
+                height: auto;
+                object-fit: contain
+                
+            }
+        
+            
+        </style>
+    </head>
+<body>
+    <!--********* TOP ORANGE PART **********-->
+
+   <nav class="px-4 py-2 text-center bg-warning text-white" >
+    <div class="d-flex justify-content-between align-items-center">
+        <!-- Left part -->
+            <span class="text-white px-4" >📍 Get in touch with us!</span>
+        <!-- Right part -->
+            <ul class="list-unstyled d-flex gap-4 mb-0">
+            <li class="list-item"><a href="#" class="list-link text-decoration-none text-white px-2">Photo Galary</a></li>
+            <li class="list-item"><a href="#" class="list-link text-decoration-none text-white px-2">About us</a></li>
+            <li class="list-item"><a href="#" class="list-link text-decoration-none text-white px-2">Contact us</a></li>
+            </ul>
+            
+     </div>
+     </nav>
+
+     <!--**************      HEADER         ***************-->
+
+      <nav class="navbar bg-white py-3 ">
+        <div class="container d-flex justify-content-between align-items-center">
+            <a class="navbar-brand text-black fs-3 " href="#">THEME</a>
+        
+                <div id="nav-menu">
+                <ul class="navbar-nav ms-auto d-flex flex-row gap-3 justify-content-around">
+                <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Sliders</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Portfolio</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Pages</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Features</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Preset</a></li>
+
+            </ul>
+            </div>
+        </div>
+      </nav>
+     
+    
+    <!--*************************       HERO SILDER     ***************************-->
+
+     <div id="carousel-slide" class="carousel">
+        <div class="carousel-inner">
+            <!-- silde 1 -->
+            <div class="carousel-item active">
+                <img src="images/slide1.png" class="d-block w-100" style="height:520px; object-fit:cover;" alt="">
+            <div class="carousel-caption ">
+                <h1 class="mb-2 title-font bg-light text-dark px-3 py-2 ">It's Not Just A Template</h1>
+                <p class="fs-4 title-font bg-dark text-light px-3 py-2 ">It Is An Amazingly Powerful Toolbox</p>
+            </div>
+            </div>
+            <!-- silde 2 -->
+             <div class="carousel-item">
+                <img src="images/slide2.png" class="d-block w-100" style="height: 520px; object-fit: cover;" alt="">
+            </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carousel-slide" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon bg-dark-subtle rounded-circle shadow-sm"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carousel-slide" data-bs-slide="next">
+            <span class="carousel-control-next-icon bg-dark-subtle rounded-circle shadow-sm"></span>
+        </button>
+     </div>
+
+
+     <!--*******************     Icon Section      ********************-->
+
+ <div class="py-5 mb-5 bg-light" >
+    <div class="row g-4 text-center">
+        <!-- ICON 1 -->
+        <div class="col-md-3">
+            <div class="rounded-circle bg-white shadow-sm d-flex justify-content-center align-items-center mx-auto"
+                style="width:70px; height:70px;">
+                <i class="fa-solid fa-mobile-screen" style="color:#f39c12; font-size:25px;"></i>
+            </div>
+            <h5 class="mt-3 title-font">Responsive Design</h5>
+            <p>Lorem ipsum dolor sit amet.</p>
+        </div>
+        <!-- ICON 2 -->
+        <div class="col-md-3">
+            <div class="rounded-circle bg-white shadow-sm d-flex justify-content-center align-items-center mx-auto"
+                style="width:70px; height:70px;">
+                <i class="fa-solid fa-flask" style="color: #ff9b3d; font-size:25px;"></i>
+            </div>
+            <h5 class="mt-3 title-font">Unlimited Colors</h5>
+            <p>Lorem ipsum dolor sit amet.</p>
+        </div>
+        <!-- ICON 3 -->
+        <div class="col-md-3">
+            <div class="rounded-circle bg-white shadow-sm d-flex justify-content-center align-items-center mx-auto"
+                style="width:70px; height:70px;">
+                <i class="fa-regular fa-square-check" style="color: #ff9b3d; font-size:25px;"></i>
+            </div>
+            <h5 class="mt-3 title-font">600+ Google Fonts</h5>
+            <p>Lorem ipsum dolor sit amet.</p>
+        </div>
+        <!-- ICON 4 -->
+        <div class="col-md-3">
+            <div class="rounded-circle bg-white shadow-sm d-flex justify-content-center align-items-center mx-auto"
+                style="width:70px; height:70px;">
+                <i class="fa-brands fa-html5" style="color: #ff9b3d; font-size:25px;"></i>
+            </div>
+            <h5 class="mt-3 title-font">UI Kit Integrated</h5>
+            <p>Lorem ipsum dolor sit amet.</p>
+        </div>
+
+    </div>
+</div>
+
+<!--**********************      Featured Projects       ************************-->
+
+<section class="container mt-4 mb-5 text-center"> 
+    <h2 class="title-font mb-3 ">Our Featured Projects</h2>
+          <div class="mx-auto my-3" style="width:60px; height:4px; background:#da840b; border-radius:5px;"></div>
+
+    <p class="text-muted mx-auto w-75" >Id alias, dicta amet quas veritatis voluptatum expedita repellendus, exercitationem commodi numquam blanditiis cumque officiis nemo et laborum sed.</p>
+
+    <div class="row g-4 mt-4 px-4">
+        <!-- CARD 1 -->
+        <div class="col-md-4">
+        <div class="card shadow-sm">
+            <img src="images/project1.jpg" class="card-img-top" alt="">
+            <div class="card-body text-start">
+                <h5 class="title-font">Project One</h5>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, maiores.</p>
+                <div class="card-bottom d-flex g-4 justify-content-between">
+                    <div class="card-bottom-left">
+                        <i class="fa-solid fa-circle-info" style="color:grey;"></i>
+                        <a href="#" class="text-start text-decoration-none" style="color:grey;">Interior Design</a>
+                    </div>
+                    <div class="card-bottom-right align-items-baseline">
+                        <a href="#" class="text-warning text-end text-decoration-none">Read More  </a>
+                        <i class="fa-solid fa-arrow-right" style="color:#f39c12;"></i>
+                    </div>
+                    </div>
+            </div>
+        </div>
+        </div>
+        <!-- CARD 2 -->
+        <div class="col-md-4">
+        <div class="card shadow-sm">
+            <img src="images/project2.jpg" class="card-img-top" alt="">
+            <div class="card-body text-start">
+                <h5 class="title-font">Project Two</h5>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, maiores.</p>
+                <div class="card-bottom d-flex g-4 justify-content-between">
+                    <div class="card-bottom-left">
+                        <i class="fa-solid fa-circle-info" style="color:grey;"></i>
+                        <a href="#" class="text-start text-decoration-none" style="color:grey;">Exterior Design</a>
+                    </div>
+                    <div class="card-bottom-right align-items-baseline">
+                        <a href="#" class="text-warning text-end text-decoration-none">Read More  </a>
+                        <i class="fa-solid fa-arrow-right" style="color:#f39c12;"></i>
+                    </div>
+                    </div>
+            </div>
+        </div>
+        </div>
+        <!-- CARD 3 -->
+        <div class="col-md-4">
+        <div class="card shadow-sm">
+            <img src="images/project3.jpg" class="card-img-top" alt="">
+            <div class="card-body text-start">
+                <h5 class="title-font">Project Three</h5>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, maiores.</p>
+                <div class="card-bottom d-flex g-4 justify-content-between">
+                    <div class="card-bottom-left">
+                        <i class="fa-solid fa-circle-info" style="color:grey;"></i>
+                        <a href="#" class="text-start text-decoration-none" style="color:grey;">Decoration Design</a>
+                    </div>
+                    <div class="card-bottom-right align-items-baseline">
+                        <a href="#" class="text-warning text-end text-decoration-none">Read More  </a>
+                        <i class="fa-solid fa-arrow-right" style="color:#f39c12;"></i>
+                    </div>
+                    </div>
+            </div>
+        </div>
+    </div>
+    </div>
+</section>
+
+<!--***********************         FEATURES        ************************-->
+
+<section class="features py-4 px-3 bg-light" >
+    <div class="container py-3 px-4 align-items-center">
+        <div class="row align-items-center py-0">
+            <!-- LEFT PART -->
+             <div class="col-md-6">
+                <h2 class="fw-bold mb-3 ">Clean and Modern Designs with Amazing Features!</h2>
+              <p class="text-muted">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab tempore nihil, mollitia amet quisquam officia numquam sequi voluptatem deleniti minima id. 
+              </p>
+             <p class="text-muted">
+                Quae voluptas harum iusto recusandae corporis cumque laboriosam. Eius blanditiis eum sapiente ipsa, id ab quidem possimus quos natus cumque consequatur 
+             </p> 
+             <!-- Bullet Points -->
+              <ul class="list-unstyled text-muted mb-4">
+                <li class="mb-2"><i class="fa-regular fa-square-check" style="color: #da840b;"></i> Lorem ipsum dolor sit.</li>
+                <li class="mb-2"><i class="fa-regular fa-square-check" style="color: #da840b;"></i> Quae voluptas harum iusto recusandae.</li>
+                <li class="mb-2"><i class="fa-regular fa-square-check" style="color: #da840b;"></i> Optio temporibus delectus mollitia.</li>
+
+              </ul>
+             <!-- Button -->
+              <a href="#" class="btn btn-warning px-4 py-2 rounded-3">
+                Take a Tour</a>
+            </div>
+            <!-- RIGHT IMAGE -->
+            <div class="col-md-6 text-md-end text-end mt-2 mt-md-0">
+                <img src="images/men.png" class="img-fluid" style="height:450px;" alt="">
+             </div>
+
+        </div>
+    </div>
+</section>
+
+<!--***************************     COSTUMERS       ****************************************-->
+    <section class="my-5 text-center ">
+        <div class="container ">
+            <!-- TITLE/ SUBTITLE -->
+            <div class="text-center mb-5">
+                <h3 class="title-font ">What our Customers say</h3>
+                <div class="mx-auto my-2" style="width:60px; height:4px; background:#da840b; border-radius:5px;"></div>
+
+                <p class="text-muted w-75 text-center mx-auto">
+                    Dolor sit amet consectetur adipisicing elit. Molestias aliquam earum mollitia ea quae quisquam beatae expedita, soluta maiores suscipit voluptatibus nesciunt repellat qui veniam, perferendis ullam explicabo totam reiciendis.
+                </p>
+            </div>
+            <!-- Row 1 -->
+             <div class="row align-items-center mb-5 px-5">
+                <!-- Left customer -->
+                 <div class="col-md-6 d-flex">
+                    <img src="images/customer1.jpg" class="rounded-circle " width="70" height="70"  alt="">
+                    <div class="text-start ms-3">
+                         <p class="text-muted mb-1 ms-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum, sit!</p>
+                        <h6 class="fw-bold text-start ms-3 mb-0" >Anthony Welch</h6>
+                        <small class="text-muted text-start ms-3" >Marketing - <span style="color:#da840b;">Travel Inc.</span></small>
+                    </div>
+                </div>
+                <!-- RIGHT customer -->
+                 <div class="col-md-6 d-flex">
+                    <img src="images/customer2.jpg" class="rounded-circle " width="70" height="70"  alt="">
+                    <div class="text-start ms-3">
+                         <p class="text-muted mb-1 ms-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum, sit!</p>
+                        <h6 class="fw-bold text-start ms-3 mb-0" >Brian Thomson</h6>
+                        <small class="text-muted text-start ms-3" >Sales Manager - <span style="color:#da840b;">Vacations Limited</span></small>
+                    </div>
+                </div>
+            </div>
+            <!-- ROW 2 -->
+             <div class="row align-items-center mb-5 px-5">
+                <!-- Left customer -->
+                 <div class="col-md-6 d-flex">
+                    <img src="images/customer3.jpg" class="rounded-circle " width="70" height="70"  alt="">
+                    <div class="text-start ms-3">
+                         <p class="text-muted mb-1 ms-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum, sit!</p>
+                        <h6 class="fw-bold text-start ms-3 mb-0" >Gerry Brooks</h6>
+                        <small class="text-muted text-start ms-3" >Accountant - <span style="color:#da840b;">Delivery & Co.</span></small>
+                    </div>
+                </div>
+                <!-- RIGHT customer -->
+                 <div class="col-md-6 d-flex">
+                    <img src="images/customer3.jpg" class="rounded-circle " width="70" height="70"  alt="">
+                    <div class="text-start ms-3">
+                         <p class="text-muted mb-1 ms-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum, sit!</p>
+                        <h6 class="fw-bold text-start ms-3 mb-0" >Victoria Christopher</h6>
+                        <small class="text-muted text-start ms-3" >Designer - <span style="color:#da840b;">Holiday & SPA</span></small>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- *************************      LATEST NEWS     ************************** -->
+
+<section class="py-5 px-5 bg-light" >
+    <h2 class="title-font mb-3 text-center">Latest News</h2>
+          <div class="mx-auto my-3" style="width:60px; height:4px; background:#da840b; border-radius:5px;"></div>
+
+    <p class="text-muted text-center mx-auto w-75" >Id alias, dicta amet quas veritatis voluptatum expedita repellendus, exercitationem commodi numquam blanditiis cumque officiis nemo et laborum sed.</p>
+
+    <div class="row g-4 mt-4 px-4">
+
+        <!-- CARD 1 -->
+        <div class="col-md-4">
+        <div class="card shadow-sm">
+            <img src="images/article4.jpg" class="card-img-top" alt="">
+            <div class="card-body text-start">
+                <h5 class="fw-bold">Latest News Article</h5>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, maiores.</p>
+                <div class="d-flex g-3 align-items-center justify-content-between small text-muted">
+                   <span><i class="fa-solid fa-clock" style="color:#da840b;"></i>  10 September 2025</span>
+                    <span><i class="fa-solid fa-user" style="color: #da840b;"></i> Super user</span>
+                    <span><i class="fa-regular fa-eye" style="color: #da840b;"></i> 1787</span>
+                </div>
+            </div>
+        </div>
+        </div>
+        <!-- CARD 2 -->
+        <div class="col-md-4">
+        <div class="card shadow-sm">
+            <img src="images/article5.jpg" class="card-img-top" alt="">
+            <div class="card-body text-start">
+                <h5 class="fw-bold">Latest News Article</h5>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, maiores.</p>
+                <div class="d-flex g-3 align-items-center justify-content-between small text-muted">
+                   <span><i class="fa-solid fa-clock" style="color:#da840b;"></i>  10 September 2025</span>
+                    <span><i class="fa-solid fa-user" style="color: #da840b;"></i> Super user</span>
+                    <span><i class="fa-regular fa-eye" style="color: #da840b;"></i> 1787</span>
+                </div>
+            </div>
+        </div>
+        </div>
+        <!-- CARD 3 -->
+        <div class="col-md-4">
+        <div class="card shadow-sm">
+            <img src="images/article6.jpg" class="card-img-top" alt="">
+            <div class="card-body text-start">
+                <h5 class="fw-bold">Latest News Article</h5>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, maiores.</p>
+                <div class="d-flex g-3 align-items-center justify-content-between small text-muted">
+                   <span><i class="fa-solid fa-clock" style="color:#da840b;"></i>  10 September 2025</span>
+                    <span><i class="fa-solid fa-user" style="color: #da840b;"></i> Super user</span>
+                    <span><i class="fa-regular fa-eye" style="color: #da840b;"></i> 1787</span>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
+</section>
+    
+<!--***************************     CLIENT LOGOS        ******************************-->
+
+<section class="py-5  text-center">
+    <div class="container px-5">
+
+        <h2 class="title-font mb-3 text-center">Our Awesome Clients</h2>
+        <div class="mx-auto my-3" style="width:60px; height:4px; background:#da840b; border-radius:5px;"></div>
+
+        <p class="text-muted text-center mx-auto w-75">
+            Id alias, dicta amet quas veritatis voluptatum expedita repellendus.
+        </p>
+
+        <!-- FIRST ROW -->
+        <div class="row g-4 justify-content-center mt-1 px-5">
+            <div class="col-6 col-md-3 text-center">
+                <div class="card d-flex h-80 p-3 shadow-sm align-items-center justify-content-center ">
+                    <img src="images/company1.png" class="img-fluid">
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3 text-center">
+                <div class="card d-flex h-80 p-3 shadow-sm align-items-center justify-content-center ">
+                    <img src="images/company2.png" class="img-fluid">
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3 text-center">
+                <div class="card d-flex h-80 p-3 shadow-sm align-items-center justify-content-center ">
+                    <img src="images/company3.png" class="img-fluid">
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3 text-center">
+                <div class="card d-flex h-80 p-3 shadow-sm align-items-center justify-content-center ">
+                    <img src="images/company4.png" class="img-fluid">
+                </div>
+            </div>
+        </div>
+
+        <!-- SECOND ROW -->
+        <div class="row g-4 justify-content-center mt-1 px-5">
+            <div class="col-6 col-md-3 text-center">
+                <div class="card d-flex h-80 p-3 shadow-sm align-items-center justify-content-center ">
+                    <img src="images/company5.png" class="img-fluid">
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3 text-center">
+                <div class="card d-flex h-80 p-3 shadow-sm align-items-center justify-content-center ">
+                    <img src="images/company6.png" class="img-fluid">
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3 text-center">
+                <div class="card d-flex h-80 p-3 shadow-sm align-items-center justify-content-center ">
+                    <img src="images/company7.png" class="img-fluid">
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3 text-center">
+                <div class="card d-flex h-80 p-3 shadow-sm align-items-center justify-content-center ">
+                    <img src="images/company8.png" class="img-fluid">
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- **************************   FOOTER  ***************************** -->
+
+    <footer class="py-5 mt-5 bg-dark text-white" >
+        <div class="container d-flex align-content-center justify-content-around g-4">
+            <div class="row g-5  ">
+                <!-- Get in touch -->
+                <div class="col-md-3">
+                    <h5 class="fw-bold">Get in Touch</h5>
+                    <div style="width:50px; height:3px; background:#da840b; margin-bottom:15px;"></div>
+                    <p><i class="fa-regular fa-house"></i>  68468 Graham Palace</p>
+                    <p><i class="fa-solid fa-phone" style="color: #ccc;"></i> 0123456789</p>
+                </div>
+                <!-- Latest news -->
+                 <div class="col-md-3">
+                    <h5 class="fw-bold">Latest News</h5>
+                <div style="width:50px; height:3px; background:#da840b; margin-bottom:15px;"></div>
+                <ul class="list-unstyled">
+                    <li><i class="fa-solid fa-greater-than me-2" style="color: #ccc;"></i> Lorem ipsum dolor sit amet.</li>
+                    <li><i class="fa-solid fa-greater-than me-2" style="color: #ccc;"></i> Lorem ipsum dolor sit.</li>
+                    <li><i class="fa-solid fa-greater-than me-2" style="color: #ccc;"></i> Lorem ipsum dolor amet.</li>
+                    <li><i class="fa-solid fa-greater-than me-2" style="color: #ccc;"></i> Lorem dolor sit amet.</li>
+                    <li><i class="fa-solid fa-greater-than me-2" style="color: #ccc;"></i> Lorem ipsum dolor sit amet.</li>
+
+                </ul>
+            </div>
+            <!-- Newletter -->
+             <div class="col-md-3">
+                <h5 class="fw-bold">Newsletter</h5>
+                  <div style="width:50px; height:3px; background:#da840b; margin-bottom:15px;"></div>
+                    <p>Stay tuned with our latest news</p>
+                    <form action="">
+                        <input type="text" class="form-control mb-2" placeholder="Name">
+                        <input type="email" class="form-control mb-2" placeholder="E-mail">
+                        <button class="btn btn-warning">Subscribe</button>
+                    </form>
+             </div>
+             <!-- Links -->
+              <div class="col-md-3">
+                <h5 class="fw-bold">Useful Links</h5>
+                <div style="width:50px; height:3px; background:#da840b; margin-bottom:15px;"></div>
+                <ul class="list-unstyled">
+                    <li><i class="fa-solid fa-greater-than me-2" style="color: #ccc;"></i>Terms & conditions</li>
+                    <li><i class="fa-solid fa-greater-than me-2" style="color: #ccc;"></i>Company Information</li>
+                    <li><i class="fa-solid fa-greater-than me-2" style="color: #ccc;"></i>Support</li>
+                    <li><i class="fa-solid fa-greater-than me-2" style="color: #ccc;"></i>Documentation</li>
+                    <li><i class="fa-solid fa-greater-than me-2" style="color: #ccc;"></i>Privacy Policy</li>
+                </ul>
+              </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
